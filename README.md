@@ -6,7 +6,7 @@
 
 **《崩坏：星穹铁道》流萤同人动态立绘 — 35 层实时 WebGL 动画**
 
-[**▶ 在线观看**](https://likefirefly.com/FireflyAfterFlare/) ｜ [FireflyDevs](https://github.com/FireflyDevs) ｜ [反馈问题](https://github.com/FireflyDevs/FireflyAfterFlare/issues)
+[**▶ 在线观看**](https://likefirefly.com/FireflyAfterFlare/) ｜ [**下载视频**](https://github.com/XingYunStar/FireflyAfterFlare/releases/tag/v1.0.0)
 
 </div>
 
@@ -23,7 +23,7 @@
 | 分支 | 内容 | 体积 | 适合 |
 | --- | --- | --- | --- |
 | **main**（本分支） | **35 张独立 WebP 图层** | 约 8.2 MB | 想单独替换 / 微调某一层；兼容 `MAX_TEXTURE_SIZE < 8192` 的设备 |
-| [**atlas-webp**](https://github.com/FireflyDevs/FireflyAfterFlare/tree/atlas-webp) | 图集版：桌面 8192 / 手机 4096 自动切换 | 约 1.6 / 1.3 MB | 想减少文件 / 请求；桌面约 128 MiB、手机约 64 MiB |
+| [**atlas-webp**](https://github.com/XingYunStar/FireflyAfterFlare/tree/atlas-webp) | 图集版：桌面 8192 / 手机 4096 自动切换 | 约 1.6 / 1.3 MB | 想减少文件 / 请求；桌面约 128 MiB、手机约 64 MiB |
 
 两个分支的引擎和交互相同，只是图层资源的组织方式不同。`main` 是默认分支。
 
@@ -52,7 +52,7 @@ const props = { motion:100, gaze:0, particles:true, mouse:true, artwork:true, cr
 ## 本地运行
 
 ```bash
-git clone -b main https://github.com/FireflyDevs/FireflyAfterFlare.git
+git clone -b main https://github.com/XingYunStar/FireflyAfterFlare.git
 cd FireflyAfterFlare
 python -m http.server 8080
 ```
